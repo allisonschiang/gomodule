@@ -1,0 +1,19 @@
+{
+  "$schema": "https://dl.viam.dev/module.schema.json",
+  "module_id": "allisonorg:gomodule",
+  "visibility": "private",
+  "url": "",
+  "description": "Modular arm component: arm",
+  "applications": null,
+  "markdown_link": "README.md",
+  "entrypoint": "bin/gomodule.exe",
+  "first_run": "",
+  "build": {
+    "build": "go build -tags no_cgo -o bin/gomodule.exe cmd/module/main.go \u0026\u0026 tar czf module.tar.gz meta.json bin/gomodule.exe",
+    "setup": "go mod tidy",
+    "path": "module.tar.gz",
+    "arch": [
+      "windows/amd64"
+    ]
+  }
+}
